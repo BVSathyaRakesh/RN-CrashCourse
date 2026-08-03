@@ -1,0 +1,10 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(npm test:*)",
+      "Bash(/Users/satkumar/Desktop/Apps/Personale/RN-CrashCourse/__tests__/START_HERE.txt:*)",
+      "Bash(/tmp/jest_summary.txt:*)",
+      "Read(//tmp/**)"
+    ]
+  }
+}
